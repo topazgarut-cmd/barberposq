@@ -1,0 +1,2 @@
+# barberposq
+Aplikasi kasir barbershop
